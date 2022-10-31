@@ -42,3 +42,8 @@ If an existing repository has not been cloned yet and it is desired to connect t
 
 Now, it is possible to push the changes to the selected remote server.
 
+## Branching
+
+Branches are used to develop features isolated from each other. The master branch is the "default" branch when a repository is created.
+
+Use other branches for development and merge them back to the master branch upon completion.
