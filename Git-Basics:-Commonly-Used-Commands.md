@@ -20,6 +20,7 @@ Local repository consists of three "trees" maintained by git. The first one is t
 Propose changes (add it to the Index) using below command.
 
 `$ git add <filename>`
+
 `$ git add *`
 
 Commit these changes by running the below command.
@@ -27,3 +28,17 @@ Commit these changes by running the below command.
 `$ git commit -m "comment"`
 
 Now the file is committed to the HEAD, but not in the remote repository yet.
+
+## Pushing Changes
+The changes are now in the HEAD of the local working copy. To send those changes to the remote repository, execute below command.
+
+`$ git push origin master`
+
+Change _master_ to the desired branch to push the changes to it.
+
+If an existing repository has not been cloned yet and it is desired to connect the repository to a remote server, run below command.
+
+`$ git remote add origin <server>`
+
+Now, it is possible to push the changes to the selected remote server.
+
