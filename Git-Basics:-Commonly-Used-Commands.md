@@ -63,3 +63,24 @@ And delete the branch again with below command.
 A branch is not available to others unless it is pushed to the remote repository.
 
 `$ git push origin <branch>`
+
+## Update and Merge
+
+To update the local repository to the newest commit, execute below command in the working directory to fetch and merge remote changes.
+
+`$ git pull`
+
+To merge another branch into the active branch (e.g. master), use below command.
+
+`$ git merge <branch>`
+
+In both cases git tries to auto-merge changes. Unfortunately, this is not always possible and results in conflicts. 
+To merge those conflicts, edit the files shown by git manually. 
+
+After changing, mark them as merged with below command.
+
+`$ git add <filename>`
+
+Before merging changes, preview them by using below command.
+
+`$ git diff <source_branch> <target_branch>`
