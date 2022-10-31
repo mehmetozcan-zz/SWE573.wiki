@@ -47,3 +47,19 @@ Now, it is possible to push the changes to the selected remote server.
 Branches are used to develop features isolated from each other. The master branch is the "default" branch when a repository is created.
 
 Use other branches for development and merge them back to the master branch upon completion.
+
+Create a new branch named "xyz" and switch to it using below command.
+
+`$ git checkout -b xyz`
+
+Switch back to master using below command.
+
+`$ git checkout master`
+
+And delete the branch again with below command.
+
+`$ git branch -d xyz`
+
+A branch is not available to others unless it is pushed to the remote repository.
+
+`$ git push origin <branch>`
