@@ -1,10 +1,10 @@
-## To Create a New Repository
+## Create a New Repository
 Create a new directory, and inside, run below command to create a new git repository.
 
 `$ git init`
 
 
-## To Checkout a Repository
+## Checkout a Repository
 Create a working copy of a local repository by running the below command.
 
 `$ git clone /path/to/repository`
