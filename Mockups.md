@@ -6,3 +6,18 @@
 ## Login Page
 
 ![image](https://user-images.githubusercontent.com/14165690/199124635-fc4e9e6b-a158-46f5-a497-48cfc915ea5e.png)
+
+
+## Dashboard
+
+![image](https://user-images.githubusercontent.com/14165690/199128753-a5e110f6-4a26-4fce-9ffa-48fc77f7cbf6.png)
+
+
+## Settings
+
+![image](https://user-images.githubusercontent.com/14165690/199129958-86daf026-07cb-466b-ae8f-1679efaeb7ab.png)
+
+
+## Profile
+
+
