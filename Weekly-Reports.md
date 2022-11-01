@@ -36,3 +36,17 @@ Possible personas, elicitation of requirements, mockups.
 | Persona definitions | 2 |
 | Elicitation questions, requirements revision | 4 |
 | Mockups using balsamiq | 3 |
+
+## Week 4
+
+25 October -1 November
+
+Django setup: Python, MySQL, mysqlclient DB connector, Django Tutorial... 
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Python installation | 1 |
+| MySQL installation with Visual Studio  | 2 |
+| MySQL DB connection  | 2 |
+| Follow tutorial to build a basic app | 3 |
+
