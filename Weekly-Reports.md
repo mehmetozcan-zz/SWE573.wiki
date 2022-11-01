@@ -20,6 +20,8 @@ Review the basics of the git versioning system and document what is learned.
 
 Prepare requirements for the social media app to be developed. 
 
+| Work Item | Duration (hour) |
+| ---         |     ---      |
 | Brainstorming and research | 2 |
 | List requirements | 3 |
 
