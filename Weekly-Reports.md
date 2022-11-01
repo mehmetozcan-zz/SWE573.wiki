@@ -12,4 +12,6 @@ Review the basics of the git versioning system and document what is learned.
 | Create issues and Wiki | 2 |
 | Learn git basics | 2 |
 | Document learned git features | 3 |
+| Review Wikidata | 1 |
+
 
