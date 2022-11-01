@@ -35,4 +35,4 @@ Possible personas, elicitation of requirements, mockups.
 | ---         |     ---      |
 | Persona definitions | 2 |
 | Elicitation questions, requirements revision | 4 |
-| Mockups | 3 |
+| Mockups using balsamiq | 3 |
