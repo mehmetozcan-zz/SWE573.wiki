@@ -14,4 +14,13 @@ Review the basics of the git versioning system and document what is learned.
 | Document learned git features | 3 |
 | Review Wikidata | 1 |
 
+## Week 2
+
+11-18 October
+
+Prepare requirements for the social media app to be developed. 
+
+| Brainstorming and research | 2 |
+| List requirements | 3 |
+
 
