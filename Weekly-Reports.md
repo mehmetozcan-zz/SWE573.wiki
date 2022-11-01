@@ -25,4 +25,14 @@ Prepare requirements for the social media app to be developed.
 | Brainstorming and research | 2 |
 | List requirements | 3 |
 
+## Week 3
 
+18-25 October
+
+Possible personas, elicitation of requirements, mockups. 
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Persona definitions | 2 |
+| Elicitation questions, requirements revision | 4 |
+| Mockups | 3 |
