@@ -1,0 +1,1 @@
+In this project, it is aimed to prepare a web application which enables its users to follow their desired topics or accounts from different popular social media platforms via single user interface. Besides, it will also be possible to save desired posts under the personal space, and share them with the other desired users of the app.  
