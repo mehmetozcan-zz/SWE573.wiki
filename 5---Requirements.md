@@ -8,6 +8,8 @@
 
 * As a user, I want to login to the application by using my Google or Facebook account, so that I can access my personal space.
 
+* As a user, I want to logout from the application, so that I can be sure someone else using the same computer cannot access my private space.
+
 * As a user, I want to access my profile, so that I can change my password.
 
 * As a user, I want to add some specific hashtags for specific social media platforms, so that I can start following the topics I am interested in.
