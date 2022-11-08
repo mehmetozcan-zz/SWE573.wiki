@@ -50,3 +50,13 @@ Django setup: Python, MySQL, mysqlclient DB connector, Django Tutorial...
 | MySQL DB connection  | 2 |
 | Follow tutorial to build a basic app | 3 |
 
+## Week 5
+
+1 November -8 November
+
+User login of the application...
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| User Login Development of the Project | 8 |
+| Struggle with Git for Pushing the Code | 2 |
