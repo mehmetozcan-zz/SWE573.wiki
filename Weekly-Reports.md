@@ -39,7 +39,7 @@ Possible personas, elicitation of requirements, mockups.
 
 ## Week 4
 
-25 October -1 November
+25 October - 1 November
 
 Django setup: Python, MySQL, mysqlclient DB connector, Django Tutorial... 
 
@@ -52,11 +52,31 @@ Django setup: Python, MySQL, mysqlclient DB connector, Django Tutorial...
 
 ## Week 5
 
-1 November -8 November
+1 - 8 November
 
 User login of the application...
 
 | Work Item | Duration (hour) |
 | ---         |     ---      |
-| User Login Development of the Project | 8 |
+| User Log in Development of the Project | 8 |
 | Struggle with Git for Pushing the Code | 2 |
+
+## Week 6
+
+8 - 15 November
+
+User signup of the application...
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| User Sign Up Development of the Project | 4 |
+
+## Week 7
+
+15 - 22 November
+
+Password reset of the application...
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Password Reset via E-mail Development of the Project | 4 |
