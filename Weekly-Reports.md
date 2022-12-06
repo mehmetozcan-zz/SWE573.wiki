@@ -80,3 +80,26 @@ Password reset of the application...
 | Work Item | Duration (hour) |
 | ---         |     ---      |
 | Password Reset via E-mail Development of the Project | 4 |
+
+## Week 8
+
+22 - 29 November
+
+Dockerize the application...
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Dockerize the application | 4 |
+| Dockerize the database | 4 |
+| Solve connection problem between 2 containers | 4 |
+
+## Week 9
+
+29 November - 06 December
+
+Posts page infrastructure...
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Posts page infrastructure prepared | 4 |
+
