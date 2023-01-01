@@ -103,6 +103,7 @@ Posts page infrastructure...
 | ---         |     ---      |
 | Posts page infrastructure prepared | 4 |
 
+## Week 10
 
 06 - 13 December
 
@@ -115,6 +116,8 @@ Create, update, delete posts; update navigation bar; add profile page...
 | Add profile page | 2 |
 
 
+## Week 11
+
 13 - 20 December
 
 Deploy and run the application on AWS.
@@ -124,6 +127,8 @@ Deploy and run the application on AWS.
 | Deploy and run the application on AWS | 5 |
 | Configure the AWS to make application reached over the internet | 2 |
 
+
+## Week 12
 
 20 - 27 December
 
