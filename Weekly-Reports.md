@@ -103,3 +103,38 @@ Posts page infrastructure...
 | ---         |     ---      |
 | Posts page infrastructure prepared | 4 |
 
+
+06 - 13 December
+
+Create, update, delete posts; update navigation bar; add profile page...
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Create, update, delete posts | 8 |
+| Update navigation bar | 1 |
+| Add profile page | 2 |
+
+
+13 - 20 December
+
+Deploy and run the application on AWS.
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Deploy and run the application on AWS | 5 |
+| Configure the AWS to make application reached over the internet | 2 |
+
+
+20 - 27 December
+
+Add links and their previews to posts; add tags to posts; add follow / unfollow; create MySpace; add posts to favourites; search keywords... 
+
+| Work Item | Duration (hour) |
+| ---         |     ---      |
+| Add links and previews | 8 |
+| Add follow / unfollow feature | 6 |
+| Add tags to posts feature | 4 |
+| Add to favourites feature | 5 |
+| Create MySpace page | 3 |
+| Keyword search feature | 5 |
+
