@@ -13,3 +13,17 @@ Using containers is advantageous since it implies that an application can operat
 ## Resource
 
 To get started, all useful information can be found at https://docs.docker.com/get-started/
+
+## Useful Commands
+
+Docker version
+$ docker --version
+
+Running containers
+$ docker ps
+
+Run a container
+$ docker run <container_name>
+
+All containers
+$ docker container ls --all
