@@ -20,14 +20,22 @@ Docker version
 
 $ docker --version
 
-Running containers
+See running containers
 
 $ docker ps
+
+See all containers
+
+$ docker container ls --all
 
 Run a container
 
 $ docker run <container_name>
 
-All containers
+Build a container
 
-$ docker container ls --all
+$ docker build
+
+Build and run docker image
+
+$ docker-compose up
