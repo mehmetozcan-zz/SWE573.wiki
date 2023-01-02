@@ -32,7 +32,7 @@ Run a container
 
 $ docker run <container_name>
 
-Build a container
+Build a docker image
 
 $ docker build
 
