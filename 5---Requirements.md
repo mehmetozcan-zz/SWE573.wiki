@@ -69,8 +69,8 @@
 
 * The application shall be dockerized, so that it can be deployed and run on any platform easily.
 
-* The application shall be deployed to cloud and assigned a public IP, so that it can be reachable over internet.
+* The application shall be deployed to cloud and assigned a public IP, so that it can be reachable over the internet.
 
 * Error logs shall be tracked in the system, so that the developer can investigate any problem that occurs in the system.
 
-* Daily register, login, post counts shall be reachable, so that the succeess of the the app can be tracked.
+* Register, login, post counts shall be reachable, so that the succeess of the the app can be tracked.
